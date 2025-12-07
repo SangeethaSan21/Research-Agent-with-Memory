@@ -1,0 +1,6 @@
+groq
+tavily-python
+supabase
+openai
+python-dotenv
+sentence-transformers
